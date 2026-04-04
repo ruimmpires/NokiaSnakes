@@ -1,0 +1,5 @@
+{
+  "name": "Retro Nokia Snake",
+  "description": "A classic Nokia-style Snake game with Google Authentication and global high scores.",
+  "requestFramePermissions": []
+}
